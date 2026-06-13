@@ -1,0 +1,21 @@
+{
+  "name": "neo-design-patterns-hw-04",
+  "version": "1.0.0",
+  "description": "Домашнє завдання до Теми 4: Одинак, Будівельник, Прототип",
+  "main": "index.js",
+  "scripts": {
+    "start:singleton": "ts-node src/singleton/main.ts",
+    "start:builder": "ts-node src/builder/main.ts",
+    "start:prototype": "ts-node src/prototype/main.ts",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "KaterynaYevych <katerinaevich@gmail.com>",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
